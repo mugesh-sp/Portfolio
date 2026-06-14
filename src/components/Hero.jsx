@@ -1,3 +1,5 @@
+import mugesh from "../assets/mugesh.PNG";
+
 export default function Hero() {
   return (
     <section
@@ -44,9 +46,9 @@ export default function Hero() {
 
         <div className="flex justify-center">
           <img
-            src="/src/assets/mugesh.PNG"
+            src={mugesh}
             alt="Mugesh"
-            className="w-[350px] rounded-[40px]"
+            className="w-87.5 rounded-[40px] border-4 border-cyan-500"
           />
         </div>
 
