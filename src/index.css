@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --bg: #050816;
+  --card: rgba(255,255,255,0.05);
+  --primary: #00d4ff;
+  --secondary: #7c3aed;
+}
+
+body {
+  background: #050816;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0,255,255,0.18), transparent 70%);
+  top: -200px;
+  left: -200px;
+  z-index: -1;
+  animation: move1 18s infinite alternate ease-in-out;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  width: 700px;
+  height: 700px;
+  background: radial-gradient(circle, rgba(0,100,255,0.15), transparent 70%);
+  bottom: -250px;
+  right: -250px;
+  z-index: -1;
+  animation: move2 22s infinite alternate ease-in-out;
+}
+
+@keyframes move1 {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(250px, 150px);
+  }
+}
+
+@keyframes move2 {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(-250px, -150px);
+  }
+}
+.hero-bg {
+  background-image:
+    linear-gradient(rgba(0,255,255,0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,255,0.03) 1px, transparent 1px);
+
+  background-size: 40px 40px;
+
+  animation: gridMove 15s linear infinite;
+}
+
+@keyframes gridMove {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 40px 40px;
+  }
+}
